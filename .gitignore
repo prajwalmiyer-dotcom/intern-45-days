@@ -1,0 +1,19 @@
+
+# Python virtual environments
+day13_env/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# MNIST dataset
+mnist.npz
+
+# Saved model files
+*.pth
+*.pt
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
