@@ -1,0 +1,6 @@
+Image Index,True Label,Predicted Label,Prediction Status
+0,7,7,Correct
+1,2,2,Correct
+2,1,1,Correct
+3,0,0,Correct
+4,4,4,Correct
